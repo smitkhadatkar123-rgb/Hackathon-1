@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirai Explorer</title>
+    <style>
+        body {
+          margin: 0px;
+          font-family: Arial, sans-serif;
+          text-align: center;
+          background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+          scroll-behavior: smooth;
+        }
+
+        header {
+          background: url(headerbg2.jpg) center/cover;
+          height: 250px;
+          color: white;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          position: relative;
+          
+        }
+          header h1 {
+          background: rgba(0,0,0,0.5);
+          padding: 10px 20px;
+          border-radius: 6px;
+          margin-bottom: 15px;
+          opacity: 0;
+          transform: translateY(-30px);
+          animation: fadeInDown 1.5s ease forwards;
+        }
+
+        header nav 
+        {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 1.5s ease forwards;
+        animation-delay: 0.2s; /* starts after the title */
+        }
+        nav {
+          background: rgba(0, 0, 0, 0.6);
+          padding: 10px 20px;
+          border-radius: 6px;
+        }
+        nav a {
+          margin: 0 15px;
+          text-decoration: none;
+          color: white;
+          font-weight: bold;
+          transition: color 0.3s ease;
+        }
+        nav a:hover {
+          color: #ff7b00;
+        }
+
+        section {
+          padding: 40px 20px;
+        }
+        .cards{
+            display: flex;
+            gap: 60px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .card{
+            background: white;
+            border-radius: 8px;
+            width: 750px;
+            height: auto;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeup 1.5s ease forwards;
+        }
+        .destination{
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .destinations::after{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: black;
+            margin-bottom: 20px;
+            animation: fadeInUp 2s ease;
+        }
+        @keyframes fadeInDown{
+            from{
+                opacity: 0; transform: translateY(-30px);
+            }
+            to{
+                opacity: 1; transform: translateY(0);
+            }
+        }
+        @keyframes fadeInUp{ 
+            from{opacity: 0; transform: translateY(30px);}
+            to{opacity: 1; transform: translateY(0);}
+        }
+        @keyframes fadeup{
+            to{opacity: 1; transform: translateY(0);}
+        }
+        .form{
+            border: 2px solid black;
+        }
+        contact {
+          color: white;
+          padding: 30px;
+        }
+        input, textarea {
+          padding: 8px;
+          width: 80%;
+          margin: 8px auto;
+          display: block;
+          border: none;
+          border-radius: 4px;
+        }
+        button {
+          background: #ff7b00;
+          color: white;
+          border: none;
+          padding: 10px 20px;
+          margin-top: 10px;
+          cursor: pointer;
+          border-radius: 4px;
+        }
+        button:hover {
+          background: #e66a00;
+        }
+
+        footer {
+          background: black;
+          color: white;
+          padding: 15px;
+        }
+        #home {
+          opacity: 0;
+          transform: translateY(30px);
+          animation: fadeInHome 1.5s ease forwards;
+        }
+
+        @keyframes fadeInHome {
+          from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+        }    
+    </style>
+</head>
+<body>
+    
+    <header class="shared-bg">
+        <h1>Mirai Explorer</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destination">Destinations</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+    <section id="home">
+        <h2>Home</h2>
+        <p>Welcome to Mirai Explorer! Discover new places, enjoy cultures, and explore the world with us.Mirai Explorer is your gateway to unforgettable travel experiences. <br> <br>“Mirai” means future in Japanese — and our mission is to help you explore the future of travel by combining adventure, culture, and discovery. <br>Whether you're seeking serene landscapes, thrilling adventures, or hidden cultural gems, we provide curated guides and resources to make every journey meaningful.
+        <h3>What We Offer</h3>
+        Destination Guides - Explore cities, hidden gems, and top travel spots with detailed insights.</li>
+        <br>Travel Itineraries - Ready-made plans for solo travelers, families, and adventurers.
+        <br>Tips & Hacks - Packing guides, budget travel tips, visa info, and cultural etiquette.
+        <br>
+        <h3>Why Choose Mirai Explorer</h3>
+        Authenticity - Real recommendations, not just mainstream tourist spots.
+        <br>Future-Focused - Sustainable travel ideas for eco-conscious explorers.
+        <br>Community - A platform where explorers share tips, experiences, and memories.
+        <br>Guided Inspiration - Whether you dream of mountains, beaches, or cities, we help you turn it into reality.
+      
+        </p>
+    </section>
+
+    <section id="destination" class="shared-bg">
+        <h2>Popular Destination</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="new zeland.jpeg" alt="beach">
+                <h3>New Zeland</h3>
+                <p>Relax on sunny beach with crystal clear water...</p>
+            </div>
+
+            <div class="card">
+                <img src="Greece.jpg" alt="landscape">
+                <h3>Greece</h3>
+                <p>Explorer the alps and enjoy breathtaking landscape...</p>
+            </div>
+
+            <div class="card">
+                <img src="Italy.jpeg" alt="city">
+                <h3>Italy</h3>
+                <p>The city never sleeps, full of culture and life...</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name"required>
+            <input type="email" placeholder="Your Email"required>
+            <textarea placeholder="Message" rows="4" required></textarea>
+            <button type="submit">Send</button>
+        </form> 
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Mirai Explorer | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
